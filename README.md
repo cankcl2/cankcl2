@@ -17,7 +17,7 @@
   <img alt="Businesses" src="https://img.shields.io/badge/businesses-15%2C000%2B-e76f51?style=flat-square" />
   <img alt="Websites" src="https://img.shields.io/badge/websites_on_one_codebase-650%2B-e76f51?style=flat-square" />
   <br />
-  <img alt="1009 commits" src="https://img.shields.io/badge/commits_since_June_2026-1009-2a9d8f?style=flat-square" />
+  <img alt="1059 commits" src="https://img.shields.io/badge/commits_since_June_2026-1059-2a9d8f?style=flat-square" />
   <img alt="App Store and Google Play" src="https://img.shields.io/badge/app-iOS_%2B_Android-2a9d8f?style=flat-square" />
   <img alt="Uptime" src="https://img.shields.io/badge/requests_without_a_server_error-99.9%25-2a9d8f?style=flat-square" />
 </p>
@@ -38,6 +38,7 @@ I'm the developer behind **ahaidea**, the Korean-Canadian community platform onl
 | 🧩 | **AhaBlog**: 650+ sites, one codebase | Community, club and business websites · templates edited right on the page · reservations, menus, takeout |
 | 🖨️ | [**smsigns.ca**](https://smsigns.ca): online print & sign store | A pricing engine for 10 product lines · 466,598 prices checked on every release · 300 MB uploads |
 | 🇰🇷🇨🇦 | [**Seoul to Canada**](https://seoultocanada.com): the third city | The platform's third regional site, live: its own domain, content, blue theme and regional admin on the same engine as Toronto and London |
+| 📺 | [**Catuber.ca**](https://catuber.ca): Korean-Canadian YouTubers, city by city | Local news and life told by YouTubers, by province, city and topic · members send videos, a review queue before they go live · one click on to the Toronto, London and Seoul video sections · its own domain behind Cloudflare |
 
 ### 🧪 My own apps
 
