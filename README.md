@@ -17,7 +17,7 @@
   <img alt="Businesses" src="https://img.shields.io/badge/businesses-15%2C000%2B-e76f51?style=flat-square" />
   <img alt="Websites" src="https://img.shields.io/badge/websites_on_one_codebase-650%2B-e76f51?style=flat-square" />
   <br />
-  <img alt="1059 commits" src="https://img.shields.io/badge/commits_since_June_2026-1059-2a9d8f?style=flat-square" />
+  <img alt="1129 commits" src="https://img.shields.io/badge/commits_since_June_2026-1129-2a9d8f?style=flat-square" />
   <img alt="App Store and Google Play" src="https://img.shields.io/badge/app-iOS_%2B_Android-2a9d8f?style=flat-square" />
   <img alt="Uptime" src="https://img.shields.io/badge/requests_without_a_server_error-99.9%25-2a9d8f?style=flat-square" />
 </p>
@@ -30,7 +30,7 @@ I'm the developer behind **ahaidea**, the Korean-Canadian community platform onl
 
 | | Product | Highlights |
 |---|---|---|
-| 🌐 | [**ahaidea.com**](https://ahaidea.com): community portal | The whole site redesigned live · security audit, every gap closed · two more cities on their own domains ([London](https://londonkakao.com), [Seoul](https://seoultocanada.com)) · Google-indexed pages 40k → 115k · pages up to 93% lighter |
+| 🌐 | [**ahaidea.com**](https://ahaidea.com): community portal | The whole site redesigned live · security audit, every gap closed · regional sites from one list ([London](https://londonkakao.com), [Seoul](https://seoultocanada.com) live, four more cities ready) · 동네 사랑방, a neighbourhood social space (posts, friends, private messages) · Google-indexed pages 40k → 115k · pages up to 93% lighter |
 | 🛒 | **E-commerce for businesses** | Every listed business can open its own online shop and take pickup orders: menus, order screens, SMS alerts, right inside the portal |
 | ✨ | **AI assistant & AI search** | Claude with 9 search tools over real listings · streaming answers, follow-ups, voice, map pins · prompt caching and cost logging |
 | 📱 | **ahaidea app** · [iOS](https://apps.apple.com/app/id6822760533) · [Android](https://play.google.com/store/apps/details?id=com.ahaidea.app) | React Native + a new ASP.NET Core API · empty folder → both stores in ~5 weeks · Kakao / Apple / Google sign-in |
