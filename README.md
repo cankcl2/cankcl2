@@ -17,7 +17,7 @@
   <img alt="Businesses" src="https://img.shields.io/badge/businesses-15%2C000%2B-e76f51?style=flat-square" />
   <img alt="Websites" src="https://img.shields.io/badge/websites_on_one_codebase-650%2B-e76f51?style=flat-square" />
   <br />
-  <img alt="1129 commits" src="https://img.shields.io/badge/commits_since_June_2026-1129-2a9d8f?style=flat-square" />
+  <img alt="1257 commits" src="https://img.shields.io/badge/commits_since_June_2026-1257-2a9d8f?style=flat-square" />
   <img alt="App Store and Google Play" src="https://img.shields.io/badge/app-iOS_%2B_Android-2a9d8f?style=flat-square" />
   <img alt="Uptime" src="https://img.shields.io/badge/requests_without_a_server_error-99.9%25-2a9d8f?style=flat-square" />
 </p>
@@ -30,7 +30,7 @@ I'm the developer behind **ahaidea**, the Korean-Canadian community platform onl
 
 | | Product | Highlights |
 |---|---|---|
-| 🌐 | [**ahaidea.com**](https://ahaidea.com): community portal | The whole site redesigned live · security audit, every gap closed · regional sites from one list ([London](https://londonkakao.com), [Seoul](https://seoultocanada.com) live, four more cities ready) · 동네 사랑방, a neighbourhood social space (posts, friends, private messages) · Google-indexed pages 40k → 115k · pages up to 93% lighter |
+| 🌐 | [**ahaidea.com**](https://ahaidea.com): community portal | The whole site redesigned live · security audit, every gap closed · seven regional sites live from one codebase (Toronto, [London](https://londonkakao.com), [Seoul](https://seoultocanada.com), [Montreal](https://quebecmontreal.ca), [Niagara–Hamilton](https://niagarahamilton.com), [Barrie](https://barriko.ca), [Oshawa–Kingston](https://oshawakingston.com)) · 동네 사랑방, a neighbourhood social space (posts, friends, messages, groups, meetups, job matching) · a rentals map placed by AI · Google-indexed pages 40k → 115k · pages up to 93% lighter |
 | 🛒 | **E-commerce for businesses** | Every listed business can open its own online shop and take pickup orders: menus, order screens, SMS alerts, right inside the portal |
 | ✨ | **AI assistant & AI search** | Claude with 9 search tools over real listings · streaming answers, follow-ups, voice, map pins · prompt caching and cost logging |
 | 📱 | **ahaidea app** · [iOS](https://apps.apple.com/app/id6822760533) · [Android](https://play.google.com/store/apps/details?id=com.ahaidea.app) | React Native + a new ASP.NET Core API · empty folder → both stores in ~5 weeks · Kakao / Apple / Google sign-in |
@@ -38,7 +38,7 @@ I'm the developer behind **ahaidea**, the Korean-Canadian community platform onl
 | 🧩 | **AhaBlog**: 650+ sites, one codebase | Community, club and business websites · templates edited right on the page · reservations, menus, takeout |
 | 🖨️ | [**smsigns.ca**](https://smsigns.ca): online print & sign store | A pricing engine for 10 product lines · 466,598 prices checked on every release · 300 MB uploads |
 | 🇰🇷🇨🇦 | [**Seoul to Canada**](https://seoultocanada.com): the third city | The platform's third regional site, live: its own domain, content, blue theme and regional admin on the same engine as Toronto and London |
-| 📺 | [**Catuber.ca**](https://catuber.ca): Korean-Canadian YouTubers, city by city | Local news and life told by YouTubers, by province, city and topic · members send videos, a review queue before they go live · one click on to the Toronto, London and Seoul video sections · its own domain behind Cloudflare |
+| 📺 | [**Catuber.ca**](https://catuber.ca): Korean-Canadian YouTubers, city by city | Local news and life told by YouTubers, by province, city and topic · members send videos, a review queue before they go live · one click on to any of the seven regional sites · its own domain behind Cloudflare |
 | 🤝 | [**futfs.org**](https://www.futfs.org): a Korean-Canadian crisis-line charity | Moved off WordPress to Umbraco 17 on .NET 10 with all of its content · English and Korean · every old address redirects · event calendar, search, donations, forms to a back-office inbox · cut over behind Cloudflare with the e-mail untouched |
 
 ### 🧪 My own apps
